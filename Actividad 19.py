@@ -1,5 +1,7 @@
-print("HELLO")
-print("BIENVENIDO AMABLE3  USUARIO")
+print("HELLO USUARIO")
+print("BIENVENIDO AMABLE  USUARIO")
+#Este programa esta hecho con el fin de realizar diferentes procesos matematicos
+
 #Se le pide al usuario escribir primer numero y segundo numero
 num1 = int(input("Escriba primer numero: "))
 num2 = int(input("Escriba segundo numero: "))
