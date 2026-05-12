@@ -1,4 +1,5 @@
-print("BIENVENIDO AMABLE USUARIO")
+print("HELLO")
+print("BIENVENIDO AMABLE3  USUARIO")
 #Se le pide al usuario escribir primer numero y segundo numero
 num1 = int(input("Escriba primer numero: "))
 num2 = int(input("Escriba segundo numero: "))
